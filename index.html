@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>GlowIn Home Cleaning Services | Clean • Care • Shine</title>
+  <meta name="description" content="Professional Home Cleaning Services — Connect with GlowIn Home Cleaning Services via WhatsApp, Google Maps, Instagram, Email, or Phone." />
+  <meta property="og:title" content="GlowIn Home Cleaning Services | Clean • Care • Shine" />
+  <meta property="og:description" content="Professional Home Cleaning Services — Connect with GlowIn Home Cleaning Services." />
+  <meta property="og:image" content="/assets/glowin-logo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0735B8" />
+  <link id="dynamic-favicon" rel="icon" href="/assets/glowin-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="bg-canvas" id="bg-canvas" aria-hidden="true">
+    <div class="bg-image-layer" id="bg-image-layer"></div>
+    <div class="bg-overlay-layer" id="bg-overlay-layer"></div>
+    <div class="bg-aurora"></div>
+    <canvas id="starfield-canvas" class="starfield-canvas" aria-hidden="true"></canvas>
+  </div>
+
+  <!-- Maintenance Mode View -->
+  <main id="maintenance-view" class="maintenance-shell hidden" role="main">
+    <div class="maintenance-card">
+      <div class="logo-frame shape-circle" style="width: 112px; height: 112px;">
+        <img id="maint-logo" src="/assets/glowin-logo.jpg" alt="GlowIn Home Cleaning Services" />
+      </div>
+      <span class="maint-badge">Scheduled Update</span>
+      <h1 id="maint-title">We'll Be Back Shortly</h1>
+      <p id="maint-message">GlowIn Home Cleaning Services is currently performing scheduled updates to serve you better.</p>
+      <div class="maint-tagline">CLEAN | CARE | SHINE.</div>
+    </div>
+  </main>
+
+  <!-- Public Digital Business Card -->
+  <main id="card-view" class="page-shell" role="main">
+    <article class="business-card" id="business-card">
+      <!-- TOP BRAND HEADER -->
+      <header class="card-header" id="card-header">
+        <div class="logo-wrapper" id="logo-wrapper">
+          <div class="logo-halo" aria-hidden="true"></div>
+          <a href="/admin/login" id="logo-admin-link" class="logo-admin-link" aria-label="GlowIn Home Cleaning Services">
+            <div class="logo-frame" id="logo-frame">
+              <img id="brand-logo" src="/assets/glowin-logo.jpg" alt="GlowIn Home Cleaning Services Official Logo" />
+            </div>
+          </a>
+        </div>
+
+        <h1 class="welcome-heading" id="welcome-heading">WELCOME TO GLOWIN</h1>
+        <p class="full-business-name" id="full-business-name">GlowIn Home Cleaning Services</p>
+        <p class="business-category" id="business-category">PROFESSIONAL HOME CLEANING SERVICES</p>
+        <p class="brand-tagline" id="brand-tagline">CLEAN | CARE | SHINE.</p>
+
+        <div class="glow-divider" aria-hidden="true"></div>
+      </header>
+
+      <!-- HERO EDITORIAL INTRO -->
+      <section class="hero-intro" id="hero-intro">
+        <h2 class="hero-headline" id="hero-headline">Your Trusted In-Community Home Cleaning Experts</h2>
+        <p class="hero-description" id="hero-description">
+          Professional home cleaning by trained experts. Reliable service. Exceptional care.
+        </p>
+      </section>
+
+      <!-- CONTACT ACTION BUTTONS -->
+      <section class="actions-section" aria-label="Contact Options">
+        <div class="actions-list" id="actions-list">
+          <!-- Dynamically rendered from published config (with SSR-like initial fallback) -->
+        </div>
+      </section>
+
+      <!-- CUSTOM SECTIONS -->
+      <section class="custom-sections" id="custom-sections"></section>
+
+      <!-- BOTTOM FOOTER -->
+      <footer class="card-footer" id="card-footer">
+        <p class="footer-quote" id="footer-quote">Cleaner Homes. Happier Families.</p>
+        <div class="footer-brand" id="footer-brand">GLOWIN</div>
+        <div class="footer-tagline" id="footer-tagline">CLEAN | CARE | SHINE.</div>
+        <p class="footer-copyright" id="footer-copyright">© 2026 GlowIn Home Cleaning Services. All rights reserved.</p>
+        <p class="footer-extra hidden" id="footer-extra"></p>
+      </footer>
+    </article>
+  </main>
+
+  <script src="/js/public.js"></script>
+</body>
+</html>

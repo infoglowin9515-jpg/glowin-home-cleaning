@@ -1,0 +1,11 @@
+{
+  "name": "glowin-digital-business-card",
+  "version": "1.0.0",
+  "description": "GlowIn Home Cleaning Services - Luxury Digital Business Card & Secure Admin Dashboard",
+  "scripts": {
+    "test": "node tests/run-tests.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
